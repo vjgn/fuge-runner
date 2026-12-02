@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02T21:09:41.694Z",
+  "argv": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\willfail\\willfail.js"
+  ],
+  "execArgv": [],
+  "NODE_OPTIONS": "\"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\"",
+  "cwd": "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\willfail",
+  "pid": 45496,
+  "ppid": 50576,
+  "parent": "a76f3fc0-08f2-4409-8df8-6eb6a5d7d5ce",
+  "uuid": "37b2c65b-4a80-46c4-b5f4-3f1296a1bcfe",
+  "files": [
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\willfail\\willfail.js"
+  ],
+  "sources": {},
+  "root": "d07d7450-1106-4916-9e1c-2a36a5a37f57",
+  "code": 1,
+  "signal": null,
+  "runtime": 521.8368
+}

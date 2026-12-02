@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02T21:09:52.856Z",
+  "argv": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runmetoo\\runmetoo.js"
+  ],
+  "execArgv": [],
+  "NODE_OPTIONS": "\"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\"",
+  "cwd": "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runmetoo",
+  "pid": 2980,
+  "ppid": 43720,
+  "parent": "004c47d6-8962-46ad-b58d-0dcbe396a680",
+  "uuid": "1ec1ab4c-b00a-4e5e-b561-74685dd07e94",
+  "files": [
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runmetoo\\runmetoo.js"
+  ],
+  "sources": {},
+  "root": "0b811010-eeca-44b0-b204-14b8f31ca3f2",
+  "code": 1,
+  "signal": null,
+  "runtime": 20.4639
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02T21:09:55.255Z",
+  "argv": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runmetoo\\runmetoo.js"
+  ],
+  "execArgv": [],
+  "NODE_OPTIONS": "\"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\"",
+  "cwd": "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runmetoo",
+  "pid": 50620,
+  "ppid": 51468,
+  "parent": "00816e01-2936-4b26-b3e8-891c04e468f2",
+  "uuid": "0da8d134-a0c4-47d4-8ff6-373509b7a834",
+  "files": [
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runmetoo\\runmetoo.js"
+  ],
+  "sources": {},
+  "root": "d07d7450-1106-4916-9e1c-2a36a5a37f57",
+  "code": 1,
+  "signal": null,
+  "runtime": 17.5417
+}

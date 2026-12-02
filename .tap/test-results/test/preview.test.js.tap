@@ -1,0 +1,277 @@
+TAP version 14
+# Subtest: preview test
+    1..5
+    ok 1 - should be equal
+run: node runme.js
+directory: D:\dev\Fuge\fuge-runner\test\fixture\system\runme
+repository: https://github.com/apparatus/fuge-dns.git
+test: npm test
+    ok 2 - should be equal
+    ok 3 - should be equal
+run: node runme.js
+directory: D:\dev\Fuge\fuge-runner\test\fixture\system\runme
+repository: https://github.com/apparatus/fuge-dns.git
+test: npm test
+environment:
+  AI_AGENT=github_copilot_vscode_agent
+  ALLUSERSPROFILE=C:\ProgramData
+  ANTHROPIC_API_KEY=3086e36e18034fca97f6b4a4332f81379f68fa810852402b979d8e3b92aaa31a
+  APPDATA=C:\Users\b0qdwe\AppData\Roaming
+  ChocolateyInstall=C:\ProgramData\chocolatey
+  ChocolateyLastPathUpdate=134389764687458713
+  ChocolateyToolsLocation=C:\tools
+  CLAUDE_CODE_GIT_BASH_PATH=C:\Program Files\Git\bin\bash.exe
+  CLAUDE_CODE_SSE_PORT=40119
+  CODE_SCAN_TOKEN=CSC-glpat-KFSxMnZGhSAL-8EU3nkBwW86MQp1OjF4bnQK.01.100yhtxic
+  COLOR=0
+  COLORTERM=truecolor
+  CommonProgramFiles=C:\Program Files\Common Files
+  CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+  CommonProgramW6432=C:\Program Files\Common Files
+  COMPUTERNAME=DINA2MQ63602Q9
+  ComSpec=C:\Windows\system32\cmd.exe
+  COPILOT_AGENT=1
+  COPILOT_DEBUG_NONCE=5bd9d1d12f2f996d353b04d681083678
+  DEBIAN_FRONTEND=noninteractive
+  DEVOP_TOOLS=C:\apps\devop_tools
+  DriverData=C:\Windows\System32\Drivers\DriverData
+  EDITOR=C:\Windows\notepad.exe
+  FORCE_COLOR=0
+  GIT_ASKPASS=c:\Users\b0qdwe\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass.sh
+  GIT_EDITOR=:
+  GIT_MERGE_AUTOEDIT=no
+  GIT_PAGER=cat
+  HOME=C:\Users\b0qdwe
+  HOMEDRIVE=C:
+  HOMEPATH=\Users\b0qdwe
+  INIT_CWD=D:\dev\Fuge\fuge-runner\test\fixture\system\runme
+  JAVA_HOME=C:\apps\NXJava\adopt-jdk-21.0.8_9-hotspot-x64
+  JRE_HOME=C:\apps\NXJava\adopt-jdk-21.0.8_9-hotspot-x64
+  LANG=en_US.UTF-8
+  LOCALAPPDATA=C:\Users\b0qdwe\AppData\Local
+  LOGONSERVER=\\DINA2MQ63602Q9
+  MONGO_PORT=tcp://127.0.0.1:27017
+  MONGO_PORT_27017_TCP=tcp://127.0.0.1:27017
+  MONGO_PORT_27017_TCP_ADDR=127.0.0.1
+  MONGO_PORT_27017_TCP_PORT=27017
+  MONGO_PORT_27017_TCP_PROTO=tcp
+  MONGO_SERVICE_HOST=127.0.0.1
+  MONGO_SERVICE_PORT=27017
+  NEXTHINK=C:\Program Files\Nexthink\Collector
+  NODE=C:\Program Files\nodejs\node.exe
+  NODE_EXE=C:\Program Files\nodejs\\node.exe
+  NODE_EXTRA_CA_CERTS=C:\Users\b0qdwe\.claude\certs\windows-roots.pem
+  NODE_OPTIONS="--no-warnings" "--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs" "--no-warnings" "--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs" "--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" "--no-warnings" --no-warnings
+  NO_COLOR=1
+  NPM_CLI_JS=C:\Program Files\nodejs\\node_modules\npm\bin\npm-cli.js
+  npm_command=test
+  npm_config_cache=C:\Users\b0qdwe\AppData\Local\npm-cache
+  npm_config_globalconfig=C:\Users\b0qdwe\AppData\Roaming\npm\etc\npmrc
+  npm_config_global_prefix=C:\Users\b0qdwe\AppData\Roaming\npm
+  npm_config_init_module=C:\Users\b0qdwe\.npm-init.js
+  npm_config_local_prefix=D:\dev\Fuge\fuge-runner
+  npm_config_node_gyp=C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\bin\node-gyp.js
+  npm_config_noproxy=
+  npm_config_npm_version=11.20.0
+  npm_config_prefix=C:\Users\b0qdwe\AppData\Roaming\npm
+  npm_config_userconfig=C:\Users\b0qdwe\.npmrc
+  npm_config_user_agent=npm/11.20.0 node/v26.13.0 win32 x64 workspaces/false
+  npm_execpath=C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+  npm_lifecycle_event=test
+  npm_lifecycle_script=tap "test/**/*.test.js" --branches=75 --statements=90 --functions=90 --lines=90
+  npm_node_execpath=C:\Program Files\nodejs\node.exe
+  npm_package_engines_node=*
+  npm_package_json=D:\dev\Fuge\fuge-runner\package.json
+  npm_package_name=fuge-runner
+  npm_package_version=2.0.2
+  NPM_PREFIX_JS=C:\Program Files\nodejs\\node_modules\npm\bin\npm-prefix.js
+  NPM_PREFIX_NPM_CLI_JS=C:\Users\b0qdwe\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+  NUMBER_OF_PROCESSORS=24
+  OneDrive=C:\Users\b0qdwe\OneDrive - Siemens AG
+  OneDriveCommercial=C:\Users\b0qdwe\OneDrive - Siemens AG
+  OPENSSL_CONF=C:\Program Files\OpenSSL-Win64\bin\openssl.cfg
+  OS=Windows_NT
+  Path=D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;D:\dev\Fuge\fuge-runner\node_modules\.bin;D:\dev\Fuge\node_modules\.bin;D:\dev\node_modules\.bin;D:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;c:\Users\b0qdwe\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\b0qdwe\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Python315\Scripts\;C:\Python315\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\WindowsPowerShell\Scripts\HP.ClientScriptLibrary;C:\Program Files\SafeNet\Authentication\SAC\x64;C:\Program Files\SafeNet\Authentication\SAC\x32;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\PuTTY\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\OpenSSL-Win64\bin;C:\Program Files\nodejs\;C:\Program Files\WSL\;C:\Program Files (x86)\WinSCP\;C:\Users\b0qdwe\AppData\Local\Microsoft\WindowsApps;C:\Users\b0qdwe\AppData\Roaming\npm;C:\apps\NXJava\adopt-jdk-21.0.8_9-hotspot-x64\bin;C:\Users\b0qdwe\.local\bin;C:\Users\b0qdwe\AppData\Roaming\Python\Python315\Scripts;C:\Users\b0qdwe\AppData\Local\Programs\DockerDesktop\resources\bin
+  PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW;.CPL
+  PROCESSOR_ARCHITECTURE=AMD64
+  PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 198 Stepping 2, GenuineIntel
+  PROCESSOR_LEVEL=6
+  PROCESSOR_REVISION=c602
+  ProgramData=C:\ProgramData
+  ProgramFiles=C:\Program Files
+  ProgramFiles(x86)=C:\Program Files (x86)
+  ProgramW6432=C:\Program Files
+  PROMPT=$P$G
+  PSModulePath=C:\Users\b0qdwe\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules
+  PUBLIC=C:\Users\Public
+  REDIS_PORT=tcp://127.0.0.1:27017
+  REDIS_PORT_27017_TCP=tcp://127.0.0.1:27017
+  REDIS_PORT_27017_TCP_ADDR=127.0.0.1
+  REDIS_PORT_27017_TCP_PORT=27017
+  REDIS_PORT_27017_TCP_PROTO=tcp
+  REDIS_SERVICE_HOST=127.0.0.1
+  REDIS_SERVICE_PORT=27017
+  RUNMEAGAIN_PORT=tcp://127.0.0.1:8000
+  RUNMEAGAIN_PORT_8000_TCP=tcp://127.0.0.1:8000
+  RUNMEAGAIN_PORT_8000_TCP_ADDR=127.0.0.1
+  RUNMEAGAIN_PORT_8000_TCP_PORT=8000
+  RUNMEAGAIN_PORT_8000_TCP_PROTO=tcp
+  RUNMEAGAIN_SERVICE_HOST=127.0.0.1
+  RUNMEAGAIN_SERVICE_PORT=8000
+  RUNMETOO_PORT=tcp://127.0.0.1:8001
+  RUNMETOO_PORT_8001_TCP=tcp://127.0.0.1:8001
+  RUNMETOO_PORT_8001_TCP_ADDR=127.0.0.1
+  RUNMETOO_PORT_8001_TCP_PORT=8001
+  RUNMETOO_PORT_8001_TCP_PROTO=tcp
+  RUNMETOO_SERVICE_HOST=127.0.0.1
+  RUNMETOO_SERVICE_PORT=8001
+  RUNME_PORT=tcp://127.0.0.1:8000
+  RUNME_PORT_8000_TCP=tcp://127.0.0.1:8000
+  RUNME_PORT_8000_TCP_ADDR=127.0.0.1
+  RUNME_PORT_8000_TCP_PORT=8000
+  RUNME_PORT_8000_TCP_PROTO=tcp
+  RUNME_SERVICE_HOST=127.0.0.1
+  RUNME_SERVICE_PORT=8000
+  SERVICE_HOST=127.0.0.1
+  SERVICE_PORT=8000
+  SystemDrive=C:
+  SystemRoot=C:\Windows
+  TAP=1
+  TAP_BAIL=0
+  TAP_BRANCHES=75
+  TAP_BROWSER=1
+  TAP_CHILD_ID=3
+  TAP_CHILD_KEY=0.6232387631281755
+  TAP_COVERAGE_REPORT=text
+  TAP_CWD=D:\dev\Fuge\fuge-runner
+  TAP_EXCLUDE=**/@(fixture*(s)|dist)/**
+  TAP_FUNCTIONS=90
+  TAP_INCLUDE=**/@(test?(s)|__test?(s)__)/**/*.__EXTENSIONS__
+**/*.@(test?(s)|spec).__EXTENSIONS__
+**/test?(s).__EXTENSIONS__
+  TAP_JOBS=12
+  TAP_JOB_ID=3
+  TAP_LINES=90
+  TAP_NODE_ARG=
+  TAP_PLUGIN=
+  TAP_SNAPSHOT_CLEAN_CWD=1
+  TAP_STATEMENTS=90
+  TAP_TEST_ARG=
+  TAP_TEST_ENV=
+  TAP_TIMEOUT=30
+  TEMP=C:\Users\b0qdwe\AppData\Local\Temp
+  TERM_PROGRAM=vscode
+  TERM_PROGRAM_VERSION=1.142.0
+  TMP=C:\Users\b0qdwe\AppData\Local\Temp
+  TS_NODE_TRANSPILE_ONLY=1
+  USERDNSDOMAIN=ad001.siemens.net
+  USERDOMAIN=AD001
+  USERDOMAIN_ROAMINGPROFILE=AD001
+  USERNAME=b0qdwe
+  USERPROFILE=C:\Users\b0qdwe
+  UV_NATIVE_TLS=1
+  VC17124HOME=C:\apps\MVS17124\VC
+  VS17124COMNTOOLS=C:\apps\MVS17124\Common7\Tools\
+  VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+  VSCODE_GIT_ASKPASS_MAIN=c:\Users\b0qdwe\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass-main.js
+  VSCODE_GIT_ASKPASS_NODE=C:\Program Files\Microsoft VS Code\Code.exe
+  VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-14018b00e5-sock
+  VSCODE_INJECTION=1
+  VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+  windir=C:\Windows
+  _NO_DEBUG_HEAP=1
+  _TAPJS_PROCESSINFO_COVERAGE_=1
+  _TAPJS_PROCESSINFO_COV_EXCLUDE_=/^D:\\dev\\Fuge\\fuge\-runner\\node_modules/
+  _TAPJS_PROCESSINFO_COV_EXCLUDE_FILES_=D:\dev\Fuge\fuge-runner\test\directorWatcher.test.js
+D:\dev\Fuge\fuge-runner\test\dockerRunner.test.js
+D:\dev\Fuge\fuge-runner\test\preview.test.js
+D:\dev\Fuge\fuge-runner\test\processRunner.test.js
+D:\dev\Fuge\fuge-runner\test\pull.test.js
+D:\dev\Fuge\fuge-runner\test\runner.edge.test.js
+D:\dev\Fuge\fuge-runner\test\runner.test.js
+D:\dev\Fuge\fuge-runner\test\shell.test.js
+D:\dev\Fuge\fuge-runner\test\status.test.js
+D:\dev\Fuge\fuge-runner\test\test.test.js
+  _TAPJS_PROCESSINFO_COV_FILES_=
+  _TAPJS_PROCESSINFO_CWD_=D:\dev\Fuge\fuge-runner
+  _TAPJS_PROCESSINFO_EXCLUDE_=/(^(node|tapmock):|[\\\/](\.tap|tap-snapshots)[\\\/])/
+  _TAPJS_PROCESSINFO_PARENT_=072f6aa5-0cbf-4931-86ad-bb32e6406e80
+  _TAPJS_PROCESSINFO_ROOT_=1fff6dba-12ef-45e4-82a8-03239073e9fb
+
+    ok 4 - should be equal
+    ok 5 - should be equal
+ok 1 - preview test # time=30.874ms
+
+# Subtest: docker preview test
+    1..3
+    ok 1 - should be equal
+run: {
+  "Image": "mongo",
+  "Tty": false,
+  "HostConfig": {
+    "PortBindings": {
+      "27017/tcp": [
+        {
+          "HostPort": "27017"
+        }
+      ]
+    }
+  },
+  "ExposedPorts": {
+    "27017/tcp": {}
+  },
+  "Env": [
+    "RUNME_SERVICE_HOST=127.0.0.1",
+    "RUNME_SERVICE_PORT=8000",
+    "RUNME_PORT=tcp://127.0.0.1:8000",
+    "RUNME_PORT_8000_TCP=tcp://127.0.0.1:8000",
+    "RUNME_PORT_8000_TCP_PROTO=tcp",
+    "RUNME_PORT_8000_TCP_PORT=8000",
+    "RUNME_PORT_8000_TCP_ADDR=127.0.0.1",
+    "RUNMETOO_SERVICE_HOST=127.0.0.1",
+    "RUNMETOO_SERVICE_PORT=8001",
+    "RUNMETOO_PORT=tcp://127.0.0.1:8001",
+    "RUNMETOO_PORT_8001_TCP=tcp://127.0.0.1:8001",
+    "RUNMETOO_PORT_8001_TCP_PROTO=tcp",
+    "RUNMETOO_PORT_8001_TCP_PORT=8001",
+    "RUNMETOO_PORT_8001_TCP_ADDR=127.0.0.1",
+    "RUNMEAGAIN_SERVICE_HOST=127.0.0.1",
+    "RUNMEAGAIN_SERVICE_PORT=8000",
+    "RUNMEAGAIN_PORT=tcp://127.0.0.1:8000",
+    "RUNMEAGAIN_PORT_8000_TCP=tcp://127.0.0.1:8000",
+    "RUNMEAGAIN_PORT_8000_TCP_PROTO=tcp",
+    "RUNMEAGAIN_PORT_8000_TCP_PORT=8000",
+    "RUNMEAGAIN_PORT_8000_TCP_ADDR=127.0.0.1",
+    "MONGO_SERVICE_HOST=127.0.0.1",
+    "MONGO_SERVICE_PORT=27017",
+    "MONGO_PORT=tcp://127.0.0.1:27017",
+    "MONGO_PORT_27017_TCP=tcp://127.0.0.1:27017",
+    "MONGO_PORT_27017_TCP_PROTO=tcp",
+    "MONGO_PORT_27017_TCP_PORT=27017",
+    "MONGO_PORT_27017_TCP_ADDR=127.0.0.1",
+    "REDIS_SERVICE_HOST=127.0.0.1",
+    "REDIS_SERVICE_PORT=27017",
+    "REDIS_PORT=tcp://127.0.0.1:27017",
+    "REDIS_PORT_27017_TCP=tcp://127.0.0.1:27017",
+    "REDIS_PORT_27017_TCP_PROTO=tcp",
+    "REDIS_PORT_27017_TCP_PORT=27017",
+    "REDIS_PORT_27017_TCP_ADDR=127.0.0.1",
+    "SERVICE_HOST=127.0.0.1",
+    "SERVICE_PORT=27017"
+  ]
+} undefined
+directory: 
+repository: not set
+test: not set
+    ok 2 - should be equal
+    ok 3 - should be equal
+ok 2 - docker preview test # time=10.282ms
+
+# Subtest: preview fail test
+    1..2
+    ok 1 - should be equal
+    ok 2 - should be equal
+ok 3 - preview fail test # time=6.926ms
+
+1..3
+# time=5315.122ms

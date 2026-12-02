@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02T21:09:51.594Z",
+  "argv": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runme\\runme.js"
+  ],
+  "execArgv": [],
+  "NODE_OPTIONS": "\"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\"",
+  "cwd": "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runme",
+  "pid": 54160,
+  "ppid": 13128,
+  "parent": "1b0b9647-1753-484b-b528-b66480fd273a",
+  "uuid": "43b2b89f-3746-45e6-9581-9ed804b3cff1",
+  "files": [
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\runme\\runme.js"
+  ],
+  "sources": {},
+  "root": "1fff6dba-12ef-45e4-82a8-03239073e9fb",
+  "code": 1,
+  "signal": null,
+  "runtime": 22.5234
+}

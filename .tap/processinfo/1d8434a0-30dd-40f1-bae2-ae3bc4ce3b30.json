@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02T21:09:39.580Z",
+  "argv": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\fromfile\\service.js"
+  ],
+  "execArgv": [],
+  "NODE_OPTIONS": "\"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\"",
+  "cwd": "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\fromfile",
+  "pid": 50080,
+  "ppid": 49132,
+  "parent": "c5d26a2d-e6a6-4ead-af9e-4ed63236904d",
+  "uuid": "1d8434a0-30dd-40f1-bae2-ae3bc4ce3b30",
+  "files": [
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\fromfile\\service.js",
+    "D:\\dev\\Fuge\\fuge-runner\\test\\fixture\\system\\fromfile\\response.json"
+  ],
+  "sources": {},
+  "root": "d07d7450-1106-4916-9e1c-2a36a5a37f57",
+  "code": 1,
+  "signal": null,
+  "runtime": 29.5997
+}

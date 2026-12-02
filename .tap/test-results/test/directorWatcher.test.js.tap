@@ -1,0 +1,77 @@
+TAP version 14
+# Subtest: directory watcher test
+    1..1
+    ok 1 - watcher called
+ok 1 - directory watcher test # time=124.094ms
+
+# Subtest: directory watcher disabled test
+    1..1
+    not ok 1 - t.notEqual is not a function
+      ---
+      stack: |
+        test/directorWatcher.test.js:69:7
+        Object.start (lib/support/directoryWatcher.js:37:5)
+        Test.<anonymous> (test/directorWatcher.test.js:65:11)
+      at:
+        fileName: test\directorWatcher.test.js
+        lineNumber: 69
+        columnNumber: 7
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "  },\r
+      
+        \  function (watcher) {\r
+      
+        \    t.notEqual(watcher, null, 'watcher is not null')\r
+      
+        ------^
+      
+        \    w = watcher\r
+      
+        \  })\n"
+      ...
+    
+not ok 2 - directory watcher disabled test # time=25.474ms
+  ---
+  at:
+    fileName: test\directorWatcher.test.js
+    lineNumber: 60
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('directory watcher disabled test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(1)\r
+  
+    \  var w\n"
+  ...
+
+# Subtest: directory watcher disabled for containers test
+    1..1
+    ok 1 - should be equal
+ok 3 - directory watcher disabled for containers test # time=5.56ms
+
+
+not ok 4 - timeout!
+  ---
+  signal: null
+  handles:
+    - type: FSWatcher
+      events:
+        - change
+        - error
+    - type: FSWatcher
+      events:
+        - change
+        - error
+  expired: TAP
+  test: TAP
+  ...
+
+1..4
+# time=30013.536ms

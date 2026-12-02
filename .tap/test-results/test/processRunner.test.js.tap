@@ -1,0 +1,714 @@
+TAP version 14
+# Subtest: shell runner test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:34:9
+        run (lib/support/processRunner.js:90:5)
+        Object.start (lib/support/processRunner.js:97:7)
+        test/processRunner.test.js:32:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:30:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 34
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.runshell,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \r
+      
+        \      setTimeout(function () {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 28
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('shell runner test', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  config.load(path.join(__dirname, 'fixture', 'system', 'fuge', 'fuge.yml'),
+        function (err, system) {\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 1 - shell runner test # time=195.651ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 27
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('shell runner test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: shell runner two test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:53:9
+        run (lib/support/processRunner.js:90:5)
+        Object.start (lib/support/processRunner.js:97:7)
+        test/processRunner.test.js:51:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:49:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 53
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.runshell2,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \r
+      
+        \      setTimeout(function () {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 47
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('shell runner two test', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  config.load(path.join(__dirname, 'fixture', 'system', 'fuge', 'fuge.yml'),
+        function (err, system) {\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 2 - shell runner two test # time=94.727ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 46
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('shell runner two test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: process runner test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:72:9
+        run (lib/support/processRunner.js:90:5)
+        Object.start (lib/support/processRunner.js:97:7)
+        test/processRunner.test.js:70:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:68:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 72
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.runme,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \      setTimeout(function () {\r
+      
+        \        runner.stop(system.topology.containers.runme, child.pid, function
+        (err) {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 66
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('process runner test', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  config.load(path.join(__dirname, 'fixture', 'system', 'fuge', 'fuge.yml'),
+        function (err, system) {\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 3 - process runner test # time=92.195ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 65
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('process runner test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: node runner test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:90:9
+        run (lib/support/processRunner.js:90:5)
+        Object.start (lib/support/processRunner.js:97:7)
+        test/processRunner.test.js:88:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:86:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 90
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.runnode,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \r
+      
+        \      setTimeout(function () {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 84
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('node runner test', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  config.load(path.join(__dirname, 'fixture', 'system', 'fuge', 'fuge.yml'),
+        function (err, system) {\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 4 - node runner test # time=90.566ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 83
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('node runner test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: node runner test 2
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:109:9
+        run (lib/support/processRunner.js:90:5)
+        Object.start (lib/support/processRunner.js:97:7)
+        test/processRunner.test.js:107:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:105:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 109
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.runnode2,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \r
+      
+        \      setTimeout(function () {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 103
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('node runner test 2', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  config.load(path.join(__dirname, 'fixture', 'system', 'fuge', 'fuge.yml'),
+        function (err, system) {\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 5 - node runner test 2 # time=67.437ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 102
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('node runner test 2', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: preview test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    not ok 4 - t.deepEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:129:9
+        run (lib/support/processRunner.js:90:5)
+        Object.start (lib/support/processRunner.js:97:7)
+        test/processRunner.test.js:126:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:124:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 129
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "      t.equal(null, err)\r
+      
+        \      t.equal('node', child.detail.cmd)\r
+      
+        \      t.deepEqual(['runme.js'], child.detail.args)\r
+      
+        --------^
+      
+        \    })\r
+      
+        \  })\n"
+      ...
+    
+not ok 6 - preview test # time=14.547ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 121
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('preview test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: process exit test
+    1..3
+    ok 1 - should be equal
+    ok 2 - should be equal
+sending SIGKILL to  parent process: 22004
+    ok 3 - should be equal
+ok 7 - process exit test # time=2622.371ms
+
+# Subtest: missing exec
+    1..2
+    ok 1 - should be equal
+warning: runme not started, missing execute statement
+    not ok 2 - t.notEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:159:9
+        Object.start (lib/support/processRunner.js:100:7)
+        test/processRunner.test.js:158:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:155:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 159
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    system.topology.containers.runme.run = undefined\r
+      
+        \    runner.start(system, 'live', system.topology.containers.runme, exitCb,
+        function (err) {\r
+      
+        \      t.notEqual(null, err)\r
+      
+        --------^
+      
+        \    })\r
+      
+        \  })\n"
+      ...
+    
+not ok 8 - missing exec # time=11.338ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 152
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('missing exec', function (t) {\r
+  
+    ^
+  
+    \  t.plan(2)\n"
+  ...
+
+# Subtest: process fail test
+    1..3
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - should be equal
+      ---
+      compare: ===
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 172
+        columnNumber: 9
+        isToplevel: true
+      stack: >
+        test/processRunner.test.js:172:9
+      
+        run (lib/support/processRunner.js:90:5)
+      
+        Object.start (lib/support/processRunner.js:97:7)
+      
+        test/processRunner.test.js:170:12
+      
+        node_modules/fuge-config/index.js:282:7
+      
+        validateInput (node_modules/fuge-config/index.js:77:5)
+      
+        Object.load (node_modules/fuge-config/index.js:276:5)
+      
+        Test.<anonymous> (test/processRunner.test.js:168:10)
+      
+        Test.[maybeEmitEnd] (node_modules/minipass/dist/commonjs/index.js:721:18)
+        (node_modules/minipass/src/index.ts:1022:12)
+      
+        Test.end (node_modules/minipass/dist/commonjs/index.js:474:33)
+        (node_modules/minipass/src/index.ts:745:61)
+      
+        Parser.emitComplete (node_modules/tap-parser/dist/commonjs/index.js:411:18)
+        (node_modules/tap-parser/src/index.ts:520:12)
+      
+        Parser.end (node_modules/tap-parser/dist/commonjs/index.js:396:14)
+        (node_modules/tap-parser/src/index.ts:498:10)
+      
+        test/processRunner.test.js:144:13
+      
+        lib/support/processRunner.js:120:11
+      
+        wrapper (node_modules/async/dist/async.js:272:20)
+      
+        replenish (node_modules/async/dist/async.js:442:29)
+      
+        node_modules/async/dist/async.js:452:13
+      
+        eachLimit (node_modules/async/dist/async.js:2719:36)
+      
+        awaitable (node_modules/async/dist/async.js:212:32)
+      
+        Object.eachSeries (node_modules/async/dist/async.js:2747:16)
+      
+        Object.awaitable (node_modules/async/dist/async.js:212:32)
+      
+        lib/support/processRunner.js:109:15
+      
+        lib/support/psTree.js:68:7
+      
+        Stream.a.end [as end] (node_modules/event-stream/index.js:88:5)
+      
+        end (node_modules/map-stream/index.js:115:39)
+      
+        Stream.stream.end [as end] (node_modules/map-stream/index.js:121:5)
+      
+        drain (node_modules/through/index.js:34:23)
+      
+        Stream.stream.queue.stream.push [as push] (node_modules/through/index.js:45:5)
+      
+        Stream.<anonymous> (node_modules/split/index.js:61:10)
+      
+        _end (node_modules/through/index.js:65:9)
+      
+        Stream.stream.end [as end] (node_modules/through/index.js:74:5)
+      source: "    runner.start(system, 'live', system.topology.containers.wibble,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.equal(undefined, child.pid)\r
+      
+        --------^
+      
+        \    })\r
+      
+        \  })\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -39752
+        +undefined
+      ...
+    
+not ok 9 - process fail test # time=72.76ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 165
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('process fail test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(3)\n"
+  ...
+
+# Subtest: process kill test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/processRunner.test.js:185:9
+        run (lib/support/processRunner.js:90:5)
+        Object.start (lib/support/processRunner.js:97:7)
+        test/processRunner.test.js:183:12
+        node_modules/fuge-config/index.js:282:7
+        validateInput (node_modules/fuge-config/index.js:77:5)
+        Object.load (node_modules/fuge-config/index.js:276:5)
+        Test.<anonymous> (test/processRunner.test.js:181:10)
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 185
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.runme,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \      setTimeout(function () {\r
+      
+        \        process.kill(child.pid, 'SIGKILL')\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\processRunner.test.js
+        lineNumber: 179
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('process kill test', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  config.load(path.join(__dirname, 'fixture', 'system', 'fuge', 'fuge.yml'),
+        function (err, system) {\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 10 - process kill test # time=60.388ms
+  ---
+  at:
+    fileName: test\processRunner.test.js
+    lineNumber: 178
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('process kill test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+1..10
+# time=4285.583ms
+ms

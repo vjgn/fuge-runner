@@ -1,0 +1,1684 @@
+{
+  "date": "2026-12-02T21:09:32.452Z",
+  "argv": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\dev\\Fuge\\fuge-runner\\test\\processRunner.test.js"
+  ],
+  "execArgv": [
+    "--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/typescript/dist/esm/import.mjs",
+    "--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/mock/dist/esm/import.mjs",
+    "--enable-source-maps",
+    "--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs"
+  ],
+  "NODE_OPTIONS": "\"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--import=file:///D:/dev/Fuge/fuge-runner/node_modules/@tapjs/processinfo/dist/esm/import.mjs\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\" \"--no-warnings\"",
+  "cwd": "D:\\dev\\Fuge\\fuge-runner",
+  "pid": 3052,
+  "ppid": 46672,
+  "parent": "6b0039b2-37eb-411b-b17a-e30195366ccf",
+  "uuid": "6969a7e1-d71c-46e8-b0b0-75289416c3c3",
+  "files": [
+    "D:\\dev\\Fuge\\fuge-runner\\test\\processRunner.test.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\dist\\esm\\import.mjs",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\import.mjs",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\make-error\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\util.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\configuration.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\ts-internals.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\tsconfigs.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\module-type-classifier.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\resolver-functions.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\cjs-resolve-hooks.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\node-module-type-classifier.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-internal-modules-cjs-loader.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-primordials.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-nativemodule.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-internalBinding-fs.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-internal-modules-package_json_reader.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-internal-modules-cjs-helpers.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-options.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\arg\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-internal-errors.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist-raw\\node-internal-constants.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\file-extensions.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\ts-transpile-module.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\repl.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\package.json",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\v8-compile-cache-lib\\v8-compile-cache.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\typescript\\lib\\typescript.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tsconfig\\node20\\tsconfig.json",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\import.mjs",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\mock-service.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\call-site-like.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\require-resolve.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\esm\\resolve-import-sync.min.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\esm\\is-relative-require.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\esm\\is-windows.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\export-line.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\munge-mocks.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\resolve-mock-entry-point.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\service-key.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\async-hook-domain\\dist\\mjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\minipass\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\types\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\types\\date.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\types\\timestamp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\stringify.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\final-results.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\final-plan.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\line-type.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\parse-directive.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\brace-patterns.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\plan.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\result.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\statics.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\events-to-array\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\escape.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\counts.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\diags.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\clean-yaml-object.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\character.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\word.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\util\\string.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\line.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\util\\params.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\sentence.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\css.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\json.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\diff\\array.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\patch\\apply.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\patch\\line-endings.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\patch\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\util\\distance-iterator.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\patch\\reverse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\patch\\create.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\convert\\dmp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libesm\\convert\\xml.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\format.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\styles.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\react-element-to-jsx-string.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\has-strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\has.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\same.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\character.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\word.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\util\\string.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\line.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\util\\params.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\sentence.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\css.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\json.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\diff\\array.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\patch\\apply.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\patch\\line-endings.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\patch\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\util\\distance-iterator.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\patch\\reverse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\patch\\create.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\convert\\dmp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libesm\\convert\\xml.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match-only.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match-strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match-only-strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\extra-from-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\lists.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\message-from-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\main-script.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\proc.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\minimal.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\parse-test-args.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\test-base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\is-actual-promise\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\trivial-deferred\\dist\\mjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\esc.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\test-point.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\waiter.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\implicit-end-sigil.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\normalize-message-extra.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\spawn.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\child_process.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\spawn-opts.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\process-info-node.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\json-file.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\throw-to-parser.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\stdin.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\tap-file.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\tap-dir.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\use-sync-hooks.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\worker.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\tap.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\test-built\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after-each\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\function-loop\\dist\\mjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\esm\\normalize-throws-args.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before-each\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\chdir\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\filter\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\dist\\esm\\index.min.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\opt-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\path-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-manual.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-posix.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\fs.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\readdir-or-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\ignore-enoent.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-windows.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\fix-eperm.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\retry-busy.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-move-remove.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\default-tmp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\use-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\esm\\fixture.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\mkdirp-manual.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\opts-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\mkdirp-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\find-made.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\path-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\use-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\intercept\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\mock-require.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\walk-up-path\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\serialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\serialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\constants.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\deserialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\test-stream-serialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\messages.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\test-stream-deserialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\comment.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\loc-from-at.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\loc-from-callsite.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\on-add.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-nested-location.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\print-messages.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-message-data.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-point-message-data.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-point-results.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\result-to-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\pretty-diff.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-results.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\stdio.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-map.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\clean-cwd.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\provider.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\require.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\spawn\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stdin\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\worker\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jackspeak\\dist\\esm\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\dist\\esm\\index.min.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\esm\\default-plugins.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\composer.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\doc\\directives.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\identity.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\visit.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\doc\\Document.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\Alias.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\doc\\anchors.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\Node.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\doc\\applyReviver.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\toJS.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\Collection.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\doc\\createNode.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\Scalar.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\Pair.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\stringifyPair.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\stringify.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\stringifyComment.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\stringifyString.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\foldFlowLines.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\addPairToJSMap.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\log.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\merge.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\Schema.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\common\\map.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\YAMLMap.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\stringifyCollection.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\common\\seq.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\nodes\\YAMLSeq.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\common\\string.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\tags.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\common\\null.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\core\\bool.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\core\\float.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\stringifyNumber.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\core\\int.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\core\\schema.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\json\\schema.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\binary.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\omap.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\pairs.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\schema.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\bool.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\float.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\int.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\set.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\schema\\yaml-1.1\\timestamp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\stringify\\stringifyDocument.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\errors.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\compose-doc.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\compose-node.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\compose-collection.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\resolve-block-map.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\resolve-props.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\util-contains-newline.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\util-flow-indent-check.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\util-map-includes.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\resolve-block-seq.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\resolve-flow-collection.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\resolve-end.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\compose-scalar.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\resolve-block-scalar.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\resolve-flow-scalar.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\compose\\util-empty-scalar-position.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\parse\\cst.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\parse\\cst-scalar.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\parse\\cst-stringify.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\parse\\cst-visit.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\parse\\lexer.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\parse\\line-counter.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\parse\\parser.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\public-api.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\bigint.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml\\dist\\util.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\class.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\function.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\null-object.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\regexp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\symbol.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\yaml-types\\dist\\yaml11.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\dist\\cjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\node_modules\\is-plain-object\\dist\\is-plain-object.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react\\cjs\\react.development.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@base2\\pretty-print-object\\dist\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-is\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-is\\cjs\\react-is.development.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap\\dist\\commonjs\\main.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\async-hook-domain\\dist\\cjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\minipass\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\types\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\types\\date.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\types\\timestamp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\stringify.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\final-results.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\final-plan.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\line-type.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\parse-directive.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\brace-patterns.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\plan.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\result.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\statics.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\escape.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\counts.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\diags.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\clean-yaml-object.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\call-site-like.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\require-resolve.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\character.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\word.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\util\\string.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\line.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\util\\params.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\sentence.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\css.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\json.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\diff\\array.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\patch\\apply.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\patch\\line-endings.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\patch\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\util\\distance-iterator.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\patch\\reverse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\patch\\create.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\convert\\dmp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\node_modules\\diff\\libcjs\\convert\\xml.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\format.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\styles.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\react-element-to-jsx-string.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\has-strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\has.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\same.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\character.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\word.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\util\\string.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\line.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\util\\params.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\sentence.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\css.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\json.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\diff\\array.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\patch\\apply.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\patch\\line-endings.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\patch\\parse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\util\\distance-iterator.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\patch\\reverse.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\patch\\create.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\convert\\dmp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\node_modules\\diff\\libcjs\\convert\\xml.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match-only.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match-strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match-only-strict.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\extra-from-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\lists.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\message-from-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\main-script.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\proc.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\minimal.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\parse-test-args.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\test-base.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\is-actual-promise\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\trivial-deferred\\dist\\cjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\esc.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\test-point.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\waiter.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\implicit-end-sigil.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\normalize-message-extra.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\spawn.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\child_process.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\get-exclude.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\spawn-opts.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\node-options-env.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\node-options-to-argv\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\loader-paths.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\get-import-meta-url.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\process-info-node.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\json-file.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\throw-to-parser.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\stdin.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\tap-file.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\tap-dir.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\use-sync-hooks.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\worker.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\tap.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\test-built\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after-each\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\function-loop\\dist\\cjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\commonjs\\normalize-throws-args.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before-each\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\chdir\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\filter\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\dist\\commonjs\\index.min.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\opt-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\path-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-manual.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-posix.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\fs.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\readdir-or-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\ignore-enoent.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-windows.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\fix-eperm.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\retry-busy.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-move-remove.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\default-tmp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\use-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\commonjs\\fixture.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\mkdirp-manual.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\opts-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\mkdirp-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\find-made.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\path-arg.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\use-native.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\intercept\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\mock-require.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\walk-up-path\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\mock-service.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\commonjs\\resolve-import-sync.min.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\commonjs\\is-relative-require.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\commonjs\\is-windows.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\export-line.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\munge-mocks.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\resolve-mock-entry-point.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\service-key.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\serialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\serialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\constants.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\deserialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\test-stream-serialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\messages.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\test-stream-deserialize.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\comment.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\loc-from-at.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\loc-from-callsite.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\on-add.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-nested-location.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\print-messages.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-message-data.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-point-message-data.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-point-results.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\result-to-error.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\pretty-diff.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-results.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\stdio.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-map.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\clean-cwd.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\provider.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\require.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\spawn\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stdin\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\worker\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jackspeak\\dist\\commonjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\dist\\commonjs\\index.min.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\commonjs\\default-plugins.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\signal-exit\\dist\\cjs\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\signal-exit\\dist\\cjs\\signals.js",
+    "D:\\dev\\Fuge\\fuge-runner\\lib\\support\\processRunner.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\lodash\\lodash.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\async\\dist\\async.js",
+    "D:\\dev\\Fuge\\fuge-runner\\lib\\support\\psTree.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\event-stream\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\through\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\from\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\duplexer\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\map-stream\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\pause-stream\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\split\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\stream-combiner\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\lib\\support\\util.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\split2\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\pump\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\once\\once.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\wrappy\\wrappy.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\end-of-stream\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\chalk\\source\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\chalk\\node_modules\\ansi-styles\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\supports-color\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\supports-color\\node_modules\\has-flag\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\chalk\\source\\util.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\loader.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\common.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\exception.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\mark.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\schema\\default_safe.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\schema.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\schema\\core.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\schema\\json.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\schema\\failsafe.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\str.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\seq.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\map.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\null.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\bool.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\int.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\float.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\timestamp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\merge.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\binary.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\omap.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\pairs.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\set.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\schema\\default_full.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\js\\undefined.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\js\\regexp.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\type\\js\\function.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\node_modules\\esprima\\dist\\esprima.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\js-yaml\\lib\\js-yaml\\dumper.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jsonschema\\lib\\index.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jsonschema\\lib\\validator.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jsonschema\\lib\\attribute.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jsonschema\\lib\\helpers.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jsonschema\\lib\\scan.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\schemas.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\includes.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\compose\\composeV1.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\compose\\common.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\compose\\composeV2.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\compose\\composeV3.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\kubeEnv.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\externalDns.js",
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\fuge-config\\environment.js"
+  ],
+  "sources": {
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\dist\\esm\\import.mjs": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\src\\import.mts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\util.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\util.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\configuration.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\configuration.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\ts-internals.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\ts-internals.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\tsconfigs.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\tsconfigs.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\module-type-classifier.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\module-type-classifier.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\resolver-functions.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\resolver-functions.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\cjs-resolve-hooks.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\cjs-resolve-hooks.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\node-module-type-classifier.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\node-module-type-classifier.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\file-extensions.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\file-extensions.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\ts-transpile-module.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\ts-transpile-module.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\dist\\repl.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\ts-node-temp-fork-for-pr-2009\\src\\repl.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\import.mjs": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\import.mts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\mock-service.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\mock-service.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\call-site-like.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\call-site-like.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\parse.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\parse.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\esm\\require-resolve.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\require-resolve.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\esm\\resolve-import-sync.min.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-import-sync.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-import-async.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\file-exists.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-windows.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-relative-require.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-dependency-export.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\find-dep-package.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\node_modules\\walk-up-path\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\read-json.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\read-pkg.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\find-star-match.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-conditional-value.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-export.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-dependency-export-sync.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-package-import.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-package-import-sync.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\to-file-url.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\to-path.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\errors.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\esm\\is-relative-require.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-relative-require.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\esm\\is-windows.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-windows.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\export-line.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\export-line.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\munge-mocks.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\munge-mocks.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\resolve-mock-entry-point.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\resolve-mock-entry-point.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\service-key.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\service-key.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\base.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\base.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\async-hook-domain\\dist\\mjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\async-hook-domain\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\minipass\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\minipass\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\parse.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\parse.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\types\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\types\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\types\\date.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\types\\date.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\types\\timestamp.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\types\\timestamp.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\esm\\stringify.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\stringify.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\final-results.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\final-results.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\final-plan.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\final-plan.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\line-type.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\line-type.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\parse-directive.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\parse-directive.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\brace-patterns.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\brace-patterns.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\plan.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\plan.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\result.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\result.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\statics.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\statics.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\esm\\escape.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\escape.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\counts.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\counts.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\diags.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\diags.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\clean-yaml-object.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\clean-yaml-object.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\format.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\format.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\styles.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\styles.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\react-element-to-jsx-string.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\react-element-to-jsx-string.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\has-strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\has-strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\has.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\has.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\same.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\same.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match-only.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match-only.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match-strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match-strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\esm\\match-only-strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match-only-strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\extra-from-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\extra-from-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\lists.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\lists.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\message-from-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\message-from-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\main-script.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\main-script.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\proc.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\proc.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\minimal.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\minimal.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\parse-test-args.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\parse-test-args.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\test-base.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\test-base.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\is-actual-promise\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\is-actual-promise\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\trivial-deferred\\dist\\mjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\trivial-deferred\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\esc.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\esc.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\test-point.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\test-point.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\waiter.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\waiter.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\implicit-end-sigil.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\implicit-end-sigil.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\normalize-message-extra.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\normalize-message-extra.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\spawn.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\spawn.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\child_process.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\child_process.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\spawn-opts.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\spawn-opts.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\process-info-node.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\process-info-node.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\esm\\json-file.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\json-file.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\throw-to-parser.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\throw-to-parser.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\stdin.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\stdin.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\tap-file.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\tap-file.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\tap-dir.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\tap-dir.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\use-sync-hooks.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\use-sync-hooks.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\worker.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\worker.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\esm\\tap.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\tap.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\test-built\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\test-built\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after-each\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after-each\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\function-loop\\dist\\mjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\function-loop\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\esm\\normalize-throws-args.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\src\\normalize-throws-args.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before-each\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before-each\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\chdir\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\chdir\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\filter\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\filter\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\dist\\esm\\index.min.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\balanced-match\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\brace-expansion\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\@isaacs\\nonrecursive-glob-match\\src\\numeric-range.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\@isaacs\\nonrecursive-glob-match\\src\\parse-class.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\@isaacs\\nonrecursive-glob-match\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\assert-valid-pattern.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\escape.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\unescape.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\glob.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\lru-cache\\src\\diagnostics-channel-node.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\lru-cache\\src\\perf.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\lru-cache\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\path-scurry\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minipass\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\pattern.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\ignore.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\processor.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\walker.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\has-magic.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\opt-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\opt-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\path-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\path-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-manual.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-manual.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-posix.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-posix.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\fs.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\fs.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\readdir-or-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\readdir-or-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\ignore-enoent.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\ignore-enoent.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-windows.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-windows.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\fix-eperm.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\fix-eperm.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\retry-busy.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\retry-busy.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-move-remove.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-move-remove.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\default-tmp.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\default-tmp.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\rimraf-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\esm\\use-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\use-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\esm\\fixture.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\src\\fixture.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\mkdirp-manual.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\mkdirp-manual.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\opts-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\opts-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\mkdirp-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\mkdirp-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\find-made.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\find-made.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\path-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\path-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\mjs\\use-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\use-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\intercept\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\intercept\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\esm\\mock-require.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\mock-require.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\walk-up-path\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\walk-up-path\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\serialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\serialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\serialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\serialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\constants.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\constants.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\deserialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\deserialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\test-stream-serialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\test-stream-serialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\messages.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\messages.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\esm\\test-stream-deserialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\test-stream-deserialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\comment.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\comment.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\loc-from-at.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\loc-from-at.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\loc-from-callsite.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\loc-from-callsite.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\on-add.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\on-add.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-nested-location.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-nested-location.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\print-messages.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\print-messages.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-message-data.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-message-data.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-point-message-data.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-point-message-data.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-point-results.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-point-results.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\result-to-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\result-to-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\pretty-diff.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\pretty-diff.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-results.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-results.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\stdio.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\stdio.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\esm\\test-map.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-map.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\clean-cwd.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\clean-cwd.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\provider.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\provider.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\esm\\require.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\require.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\spawn\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\spawn\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stdin\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stdin\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\worker\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\worker\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jackspeak\\dist\\esm\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jackspeak\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\dist\\esm\\index.min.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\ansi-regex\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\strip-ansi\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\eastasianwidth\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\emoji-regex\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\string-width\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\ansi-styles\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\wrap-ansi\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\esm\\default-plugins.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\src\\default-plugins.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\dist\\cjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\spacer.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\sortObject.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\tree.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\parser\\parseReactElement.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatFunction.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatComplexDataStructure.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatPropValue.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatProp.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\mergeSiblingPlainStringChildrenReducer.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\sortPropsByNames.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\createPropFilter.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatReactElementNode.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatReactFragmentNode.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatTreeNode.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\formatter\\formatTree.js",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\react-element-to-jsx-string\\src\\index.js"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@base2\\pretty-print-object\\dist\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@base2\\pretty-print-object\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap\\src\\index-cjs.cts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap\\dist\\commonjs\\main.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap\\src\\main.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\base.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\base.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\async-hook-domain\\dist\\cjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\async-hook-domain\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\minipass\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\minipass\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\parse.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\parse.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\types\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\types\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\types\\date.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\types\\date.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\types\\timestamp.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\types\\timestamp.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\dist\\commonjs\\stringify.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-yaml\\src\\stringify.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\final-results.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\final-results.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\final-plan.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\final-plan.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\line-type.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\line-type.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\parse-directive.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\parse-directive.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\brace-patterns.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\brace-patterns.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\plan.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\plan.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\result.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\result.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\statics.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\statics.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\dist\\commonjs\\escape.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tap-parser\\src\\escape.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\counts.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\counts.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\diags.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\diags.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\clean-yaml-object.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\clean-yaml-object.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\call-site-like.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\call-site-like.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\parse.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\parse.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\dist\\commonjs\\require-resolve.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stack\\src\\require-resolve-cjs.cts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\format.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\format.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\styles.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\styles.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\react-element-to-jsx-string.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\react-element-to-jsx-string-cjs.cts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\has-strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\has-strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\has.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\has.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\same.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\same.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match-only.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match-only.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match-strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match-strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\dist\\commonjs\\match-only-strict.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\tcompare\\src\\match-only-strict.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\extra-from-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\extra-from-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\lists.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\lists.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\message-from-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\message-from-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\main-script.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\main-script.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\proc.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\proc.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\minimal.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\minimal.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\parse-test-args.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\parse-test-args.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\test-base.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\test-base.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\is-actual-promise\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\is-actual-promise\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\trivial-deferred\\dist\\cjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\trivial-deferred\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\esc.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\esc.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\test-point.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\test-point.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\waiter.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\waiter.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\implicit-end-sigil.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\implicit-end-sigil.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\normalize-message-extra.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\normalize-message-extra.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\spawn.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\spawn.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\child_process.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\child_process.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\get-exclude.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\get-exclude.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\spawn-opts.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\spawn-opts.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\node-options-env.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\node-options-env.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\node-options-to-argv\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\node-options-to-argv\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\loader-paths.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\loader-paths.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\get-import-meta-url.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\get-import-meta-url-cjs.cts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\process-info-node.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\process-info-node.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\dist\\commonjs\\json-file.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\processinfo\\src\\json-file.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\throw-to-parser.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\throw-to-parser.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\stdin.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\stdin.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\tap-file.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\tap-file.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\tap-dir.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\tap-dir-cjs.cts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\use-sync-hooks.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\use-sync-hooks.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\worker.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\worker.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\dist\\commonjs\\tap.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\core\\src\\tap.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\test-built\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\test-built\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after-each\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\after-each\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\function-loop\\dist\\cjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\function-loop\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\dist\\commonjs\\normalize-throws-args.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\asserts\\src\\normalize-throws-args.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before-each\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\before-each\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\chdir\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\chdir\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\filter\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\filter\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\dist\\commonjs\\index.min.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\balanced-match\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\brace-expansion\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\@isaacs\\nonrecursive-glob-match\\src\\numeric-range.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\@isaacs\\nonrecursive-glob-match\\src\\parse-class.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\@isaacs\\nonrecursive-glob-match\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\assert-valid-pattern.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\escape.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\unescape.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minimatch\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\lru-cache\\src\\diagnostics-channel-node.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\lru-cache\\src\\perf.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\lru-cache\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\minipass\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\node_modules\\path-scurry\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\pattern.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\ignore.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\processor.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\walker.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\glob.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\has-magic.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\glob\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\opt-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\opt-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\path-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\path-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-manual.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-manual.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-posix.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-posix.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\fs.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\fs.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\readdir-or-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\readdir-or-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\ignore-enoent.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\ignore-enoent.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-windows.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-windows.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\fix-eperm.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\fix-eperm.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\retry-busy.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\retry-busy.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-move-remove.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-move-remove.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\default-tmp.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\default-tmp.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\rimraf-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\rimraf-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\dist\\commonjs\\use-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\rimraf\\src\\use-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\dist\\commonjs\\fixture.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\src\\fixture.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\mkdirp-manual.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\mkdirp-manual.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\opts-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\opts-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\mkdirp-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\mkdirp-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\find-made.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\find-made.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\path-arg.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\path-arg.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\dist\\cjs\\src\\use-native.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\fixture\\node_modules\\mkdirp\\src\\use-native.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\intercept\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\intercept\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\mock-require.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\mock-require.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\walk-up-path\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\walk-up-path\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\mock-service.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\mock-service.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\commonjs\\resolve-import-sync.min.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\file-exists.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-windows.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-relative-require.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\node_modules\\walk-up-path\\src\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\find-dep-package.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\read-json.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\read-pkg.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\find-star-match.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-conditional-value.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-export.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-dependency-export-sync.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-dependency-export.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-package-import-sync.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-package-import.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\to-file-url.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\to-path.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-import-async.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-import.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\errors.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\resolve-import-sync.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\commonjs\\is-relative-require.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-relative-require.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\dist\\commonjs\\is-windows.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\resolve-import\\src\\is-windows.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\export-line.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\export-line.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\munge-mocks.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\munge-mocks.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\resolve-mock-entry-point.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\resolve-mock-entry-point.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\dist\\commonjs\\service-key.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\mock\\src\\service-key.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\serialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\serialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\serialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\serialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\constants.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\constants.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\deserialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\deserialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\test-stream-serialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\test-stream-serialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\messages.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\messages.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\dist\\commonjs\\test-stream-deserialize.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\error-serdes\\src\\test-stream-deserialize.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\comment.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\comment.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\loc-from-at.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\loc-from-at.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\loc-from-callsite.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\loc-from-callsite.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\on-add.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\on-add.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-nested-location.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-nested-location.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\print-messages.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\print-messages.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-message-data.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-message-data.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-point-message-data.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-point-message-data.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-point-results.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-point-results.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\result-to-error.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\result-to-error.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\pretty-diff.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\pretty-diff.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-results.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-results.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\stdio.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\stdio.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\dist\\commonjs\\test-map.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\node-serialize\\src\\test-map.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\clean-cwd.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\clean-cwd.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\provider.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\provider.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\dist\\commonjs\\require.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\snapshot\\src\\require-cjs.cts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\spawn\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\spawn\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stdin\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\stdin\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\typescript\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\worker\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\worker\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jackspeak\\dist\\commonjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\jackspeak\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\dist\\commonjs\\index.min.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\ansi-regex\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\strip-ansi\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\eastasianwidth\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\emoji-regex\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\string-width\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\ansi-styles\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\wrap-ansi\\index.ts",
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@isaacs\\cliui\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\dist\\commonjs\\default-plugins.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\@tapjs\\test\\src\\default-plugins.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\signal-exit\\dist\\cjs\\index.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\signal-exit\\src\\index.ts"
+    ],
+    "D:\\dev\\Fuge\\fuge-runner\\node_modules\\signal-exit\\dist\\cjs\\signals.js": [
+      "D:\\dev\\Fuge\\fuge-runner\\node_modules\\signal-exit\\src\\signals.ts"
+    ]
+  },
+  "root": "0b811010-eeca-44b0-b204-14b8f31ca3f2",
+  "externalID": "test/processRunner.test.js",
+  "code": 1,
+  "signal": null,
+  "runtime": 18084.2712
+}

@@ -1,0 +1,301 @@
+TAP version 14
+# Subtest: crash restart test
+    1..3
+    ok 1 - should be equal
+starting: runme [node runme.js]
+starting: runmetoo [node runmetoo.js]
+starting: failfast [node willfail.js]
+    ok 2 - should be equal
+[runme - 16208]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 16208]: operable program or batch file.
+[runme] exit - status: crashed duration: 140
+{"error":null,"exitcode":1}
+[runme] attempting crash restart
+[runme - 51352]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 51352]: operable program or batch file.
+[runme] exit - status: crashed duration: 35
+{"error":null,"exitcode":1}
+[runme] attempting crash restart
+[runme - 49968]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 49968]: operable program or batch file.
+[runme] exit - status: crashed duration: 31
+{"error":null,"exitcode":1}
+[runme] attempting crash restart
+[runme - 12760]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 12760]: operable program or batch file.
+[runme] exit - status: crashed duration: 33
+{"error":null,"exitcode":1}
+[runme] attempting crash restart
+[runmetoo - 11216]: Server running at http://127.0.0.1:8001/
+[runmetoo - 11216]: node:events:505
+[runmetoo - 11216]:     throw er; // Unhandled 'error' event
+[runmetoo - 11216]:     ^
+[runmetoo - 11216]: 
+[runmetoo - 11216]: Error: listen EADDRINUSE: address already in use :::8001
+[runmetoo - 11216]:     at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+[runmetoo - 11216]:     at listenInCluster (node:net:2499:12)
+[runmetoo - 11216]:     at Server.listen (node:net:2624:7)
+[runmetoo - 11216]:     at Object.<anonymous> (D:\dev\Fuge\fuge-runner\test\fixture\system\runmetoo\runmetoo.js:9:8)
+[runmetoo - 11216]:     at Module._compile (node:internal/modules/cjs/loader:1968:14)
+[runmetoo - 11216]:     at Module._compile (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:129:24)
+[runmetoo - 11216]:     at node:internal/modules/cjs/loader:2108:10
+[runmetoo - 11216]:     at Object.newLoader [as .js] (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:134:7)
+[runmetoo - 11216]:     at Module.load (node:internal/modules/cjs/loader:1690:32)
+[runmetoo - 11216]:     at Module._load (node:internal/modules/cjs/loader:1480:12)
+[runmetoo - 11216]: Emitted 'error' event on Server instance at:
+[runmetoo - 11216]:     at emitErrorNT (node:net:2478:8)
+[runmetoo - 11216]:     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+[runmetoo - 11216]:   code: 'EADDRINUSE',
+[runmetoo - 11216]:   errno: -4091,
+[runmetoo - 11216]:   syscall: 'listen',
+[runmetoo [runmetoo] unwatch
+    ok 7 - check unwatch single container
+ok 2 - watch unwatch bad containers test # time=1032.815ms
+
+# Subtest: watch unwatch all test
+    1..3
+    ok 1 - should be equal
+[ 'runme', 'runmetoo', 'mongo' ]
+[runmetoo] watch
+    ok 2 - check watch all
+[ 'runme', 'runmetoo', 'mongo' ]
+null
+    ok 3 - check watch all
+ok 3 - watch unwatch all test # time=514.636ms
+
+# Subtest: start stop all no containers test
+    1..4
+    ok 1 - should be equal
+starting: runme [node runme.js]
+starting: runmetoo [node runmetoo.js]
+    ok 2 - should be equal
+[runme] unwatch
+[runmetoo] unwatch
+[runme - 33052]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 33052]: operable program or batch file.
+[runme] exit - status: crashed duration: 51
+{"error":null,"exitcode":1}
+[runmetoo - 12700]: Server running at http://127.0.0.1:8001/
+[runmetoo - 12700]: node:events:505
+[runmetoo - 12700]:     throw er; // Unhandled 'error' event
+[runmetoo - 12700]:     ^
+[runmetoo - 12700]: 
+[runmetoo - 12700]: Error: listen EADDRINUSE: address already in use :::8001
+[runmetoo - 12700]:     at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+[runmetoo - 12700]:     at listenInCluster (node:net:2499:12)
+[runmetoo - 12700]:     at Server.listen (node:net:2624:7)
+[runmetoo - 12700]:     at Object.<anonymous> (D:\dev\Fuge\fuge-runner\test\fixture\system\runmetoo\runmetoo.js:9:8)
+[runmetoo - 12700]:     at Module._compile (node:internal/modules/cjs/loader:1968:14)
+[runmetoo - 12700]:     at Module._compile (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:129:24)
+[runmetoo - 12700]:     at node:internal/modules/cjs/loader:2108:10
+[runmetoo - 12700]:     at Object.newLoader [as .js] (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:134:7)
+[runmetoo - 12700]:     at Module.load (node:internal/modules/cjs/loader:1690:32)
+[runmetoo - 12700]:     at Module._load (node:internal/modules/cjs/loader:1480:12)
+[runmetoo - 12700]: Emitted 'error' event on Server instance at:
+[runmetoo - 12700]:     at emitErrorNT (node:net:2478:8)
+[runmetoo - 12700]:     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+[runmetoo - 12700]:   code: 'EADDRINUSE',
+[runmetoo - 12700]:   errno: -4091,
+[runmetoo - 12700]:   syscall: 'listen',
+[runmetoo - 12700]:   address: '::',
+[runmetoo - 12700]:   port: 8001
+[runmetoo - 12700]: }
+[runmetoo - 12700]: 
+[runmetoo - 12700]: Node.js v26.13.0
+[runmetoo] exit - status: crashed duration: 285
+{"error":null,"exitcode":1}
+starting: runme [node runme.js]
+starting: runmetoo [node runmetoo.js]
+    ok 3 - should be equal
+stopping: runme
+[runme - 29808]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 29808]: operable program or batch file.
+[runme] exit - status: normally duration: 0s
+[runmetoo - 51620]: Server running at http://127.0.0.1:8001/
+[runmetoo - 51620]: node:events:505
+[runmetoo - 51620]:     throw er; // Unhandled 'error' event
+[runmetoo - 51620]:     ^
+[runmetoo - 51620]: 
+[runmetoo - 51620]: Error: listen EADDRINUSE: address already in use :::8001
+[runmetoo - 51620]:     at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+[runmetoo - 51620]:     at listenInCluster (node:net:2499:12)
+[runmetoo - 51620]:     at Server.listen (node:net:2624:7)
+[runmetoo - 51620]:     at Object.<anonymous> (D:\dev\Fuge\fuge-runner\test\fixture\system\runmetoo\runmetoo.js:9:8)
+[runmetoo - 51620]:     at Module._compile (node:internal/modules/cjs/loader:1968:14)
+[runmetoo - 51620]:     at Module._compile (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:129:24)
+[runmetoo - 51620]:     at node:internal/modules/cjs/loader:2108:10
+[runmetoo - 51620]:     at Object.newLoader [as .js] (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:134:7)
+[runmetoo - 51620]:     at Module.load (node:internal/modules/cjs/loader:1690:32)
+[runmetoo - 51620]:     at Module._load (node:internal/modules/cjs/loader:1480:12)
+[runmetoo - 51620]: Emitted 'error' event on Server instance at:
+[runmetoo - 51620]:     at emitErrorNT (node:net:2478:8)
+[runmetoo - 51620]:     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+[runmetoo - 51620]:   code: 'EADDRINUSE',
+[runmetoo - 51620]:   errno: -4091,
+[runmetoo - 51620]:   syscall: 'listen',
+[runmetoo - 51620]:   address: '::',
+[runmetoo - 51620]:   port: 8001
+[runmetoo - 51620]: }
+[runmetoo - 51620]: 
+[runmetoo - 51620]: Node.js v26.13.0
+[runmetoo] exit - status: crashed duration: 306
+{"error":null,"exitcode":1}
+sending SIGKILL to  parent process: 29808
+    ok 4 - should be equal
+ok 4 - start stop all no containers test # time=2400.771ms
+
+# Subtest: stop unknown container test
+    1..3
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+ok 5 - stop unknown container test # time=4.462ms
+
+# Subtest: start unknown container test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+ok 6 - start unknown container test # time=2.89ms
+
+# Subtest: start missing execute test
+    1..5
+    ok 1 - should be equal
+starting: runme [node runme.js]
+    ok 2 - should be equal
+[runme - 52568]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 52568]: operable program or batch file.
+[runme] exit - status: crashed duration: 29
+{"error":null,"exitcode":1}
+starting: runme [node runme.js]
+runmetoo - 50096]:     at Module.load (node:internal/modules/cjs/loader:1690:32)
+[runmetoo - 50096]:     at Module._load (node:internal/modules/cjs/loader:1480:12)
+[runmetoo - 50096]: Emitted 'error' event on Server instance at:
+[runmetoo - 50096]:     at emitErrorNT (node:net:2478:8)
+[runmetoo - 50096]:     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+[runmetoo - 50096]:   code: 'EADDRINUSE',
+[runmetoo - 50096]:   errno: -4091,
+[runmetoo - 50096]:   syscall: 'listen',
+[runmetoo - 50096]:   address: '::',
+[runmetoo - 50096]:   port: 8001
+[runmetoo - 50096]: }
+[runmetoo - 50096]: 
+[runmetoo - 50096]: Node.js v26.13.0
+[runmetoo] exit - status: crashed duration: 336
+{"error":null,"exitcode":1}
+[runmetoo] attempting crash restart
+[failfast - 37020]: fail fast starting up
+[runmetoo - 50300]: Server running at http://127.0.0.1:8001/
+[runmetoo - 50300]: node:events:505
+[runmetoo - 50300]:     throw er; // Unhandled 'error' event
+[runmetoo - 50300]:     ^
+[runmetoo - 50300]: 
+[runmetoo - 50300]: Error: listen EADDRINUSE: address already in use :::8001
+[runmetoo - 50300]:     at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+[runmetoo - 50300]:     at listenInCluster (node:net:2499:12)
+[runmetoo - 50300]:     at Server.listen (node:net:2624:7)
+[runmetoo - 50300]:     at Object.<anonymous> (D:\dev\Fuge\fuge-runner\test\fixture\system\runmetoo\runmetoo.js:9:8)
+[runmetoo - 50300]:     at Module._compile (node:internal/modules/cjs/loader:1968:14)
+[runmetoo - 50300]:     at Module._compile (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:129:24)
+[runmetoo - 50300]:     at node:internal/modules/cjs/loader:2108:10
+[runmetoo - 50300]:     at Object.newLoader [as .js] (D:\dev\Fuge\fuge-runner\node_modules\pirates\lib\index.js:134:7)
+[runmetoo - 50300]:     at Module.load (node:internal/modules/cjs/loader:1690:32)
+[runmetoo - starting: runmetoo [node runmetoo.js]
+    ok 2 - should be equal
+[runme] unwatch
+[runmetoo] unwatch
+[runme - 46860]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 46860]: operable program or batch file.
+[runme] exit - status: crashed duration: 51
+{"error":null,"exitcode":1}
+[runmetoo - 53524]: Server running at http://127.0.0.1:8001/
+[runmetoo - 53524]: node:events:505
+[runmetoo - 53524]:     throw er; // Unhandled 'error' event
+[runmetoo - 53524]:     ^
+[runmetoo - 53524]: 
+[runmetoo - 53524]: Error: listen EADDRINUSE: address already in use :::8001
+[runmetoo - 53524]:     at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+[runmetoo - 53524]:     at listenInCluster (node:net:2499:12)
+[runmetoo - 53524]:     at Server.listen[failfast - 39852]: fail fast starting up
+[failfast] exit - status: normally duration: 0s
+sending SIGKILL to  parent process: 39852
+    ok 3 - should be equal
+ok 1 - crash restart test # time=3911.314ms
+
+# Subtest: watch unwatch bad containers test
+    1..7
+    ok 1 - should be equal
+    ok 2 - check watch missing container
+    ok 3 - check watch non exec container
+    ok 4 - check watch non process container
+[runmetoo] watch
+    ok 5 - check watch OK
+    ok 6 - check already monitored
+pirates\lib\index.js:134:7)
+[runmetoo - 53524]:     at Module.load (node:internal/modules/cjs/loader:1690:32)
+[runmetoo - 53524]:     at Module._load (node:internal/modules/cjs/loader:1480:12)
+[runmetoo - 53524]: Emitted 'error' event on Server instance at:
+[runmetoo - 53524]:     at emitErrorNT (node:net:2478:8)
+[runmetoo - 53524]:     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+[runmetoo - 53524]:   code: 'EADDRINUSE',
+[runmetoo - 53524]:   errno: -4091,
+[runmetoo - 53524]:   syscall: 'listen',
+[runmetoo - 53524]:   address: '::',
+[runmetoo - 53524]:   port: 8001
+[runmetoo - 53524]: }
+[runmetoo - 53524]: 
+[runmetoo - 53524]: Node.js v26.13.0
+[runmetoo] exit - status: crashed duration: 307
+{"error":null,"exitcode":1}
+starting: runme [node runme.js]
+starting: runmetoo [node runmetoo.js]
+    ok 3 - should be equal
+stopping: runme
+[runme - 50872]: 'C:\Program' is not recognized as an internal or external command,
+[runme - 50872]: operable program or batch file.
+[runme] exit - status: normally duration: 0s
+[runmetoo - 40416]: Server running at http://127.0.0.1:8001/
+sending SIGKILL to  parent process: 50872
+stopping: runmetoo
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             sending SIGKILL to  parent process: 27328
+    ok 4 - should be equal
+    ok 5 - should be equal
+not ok 7 - start missing execute test # time=3675.442ms
+  ---
+  at:
+    fileName: test\runner.edge.test.js
+    lineNumber: 178
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('start missing execute test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(5)\n"
+  ...
+
+ time=3608.858ms
+  ---
+  at:
+    fileName: test\runner.edge.test.js
+    lineNumber: 178
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('start missing execute test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(5)\n"
+  ...
+
+1..7
+# time=15747.838ms

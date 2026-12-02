@@ -15,8 +15,8 @@
 'use strict'
 
 var fs = require('fs')
+var http = require('http')
 var path = require('path')
-var request = require('request')
 var docker = require('./helpers/dockerMocks')
 var proxyquire = require('proxyquire')
 proxyquire('../lib/support/dockerRunner', {dockerode: docker.Docker})
@@ -36,6 +36,24 @@ function configureLogs (system) {
     fs.mkdirSync(path.join(logPath, 'test'))
   }
   system.global.log_path = logPath
+}
+
+
+function requestPage (url, cb) {
+  var req = http.get(url, function (response) {
+    var body = ''
+    response.setEncoding('utf8')
+    response.on('data', function (chunk) {
+      body += chunk
+    })
+    response.on('end', function () {
+      cb(null, response, body)
+    })
+  })
+
+  req.on('error', function (err) {
+    cb(err)
+  })
 }
 
 
@@ -241,13 +259,13 @@ test('watcher restart test', function (t) {
       t.equal(err, null)
 
       setTimeout(function () {
-        request('http://localhost:8000', function (error, response, body) {
+        requestPage('http://localhost:8000', function (error, response, body) {
           t.equal(error, null)
           t.equal(body, 'Hello World!\n')
 
           fs.writeFileSync(fixPath, '{ "resp": "Hello Fish!\\n" }', 'utf8')
           setTimeout(function () {
-            request('http://localhost:8000', function (error, response, body) {
+            requestPage('http://localhost:8000', function (error, response, body) {
               t.equal(error, null)
               t.equal(body, 'Hello Fish!\n')
               main.stopAll(system, function (err) {

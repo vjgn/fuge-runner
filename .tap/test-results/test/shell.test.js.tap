@@ -1,0 +1,61 @@
+TAP version 14
+# Subtest: shell execute test
+    1..2
+    ok 1 - should be equal
+[_shell - 36568]: 'ls' is not recognized as an internal or external command,
+[_shell - 36568]: operable program or batch file.
+    ok 2 - should be equal
+ok 1 - shell execute test # time=282.416ms
+
+# Subtest: apply execute test
+    1..2
+    ok 1 - should be equal
+[runme]
+[runme_apply - 3556]: 'ls' is not recognized as an internal or external command,
+[runme_apply - 3556]: operable program or batch file.
+    not ok 2 - test unfinished
+      ---
+      at:
+        fileName: test\shell.test.js
+        lineNumber: 47
+        columnNumber: 1
+        typeName: Object
+      stack: >
+        Object.<anonymous> (test/shell.test.js:47:1)
+      
+        Object.require.extensions.<computed> [as .js]
+        (node_modules/@isaacs/ts-node-temp-fork-for-pr-2009/dist/index.js:784:20)
+        (node_modules/@isaacs/ts-node-temp-fork-for-pr-2009/src/index.ts:1358:43)
+      test: apply execute test
+      source: "\r
+      
+        \r
+      
+        test('apply execute test', function (t) {\r
+      
+        ^
+      
+        \  t.plan(2)\n"
+      ...
+    
+not ok 2 - apply execute test # time=365.213ms
+  ---
+  at:
+    fileName: test\shell.test.js
+    lineNumber: 47
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('apply execute test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(2)\n"
+  ...
+
+1..2
+# time=3359.327ms
+s

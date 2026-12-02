@@ -1,0 +1,356 @@
+TAP version 14
+# Subtest: docker runner test
+    1..6
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    not ok 4 - t.notEqual is not a function
+      ---
+      stack: |
+        test/dockerRunner.test.js:39:9
+        lib/support/dockerRunner.js:144:13
+        Object.start (test/helpers/dockerMocks.js:60:5)
+        lib/support/dockerRunner.js:138:13
+        Object.attach (test/helpers/dockerMocks.js:51:14)
+        lib/support/dockerRunner.js:135:11
+        Object.attach (test/helpers/dockerMocks.js:49:14)
+        lib/support/dockerRunner.js:132:9
+        Docker.createContainer (test/helpers/dockerMocks.js:139:5)
+        Object.start (lib/support/dockerRunner.js:129:12)
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 39
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.wibble,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \      setTimeout(function () {\r
+      
+        \        runner.stop(system.topology.containers.wibble, 'asdf', function (err)
+        {\n"
+      ...
+    
+    not ok 5 - test count(4) != plan(6)
+      ---
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 30
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('docker runner test', function (t) {\r
+      
+        \  t.plan(6)\r
+      
+        ----^
+      
+        \r
+      
+        \  var runner = dockerRunner()\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -6
+        +4
+      ...
+    
+    # test count(5) != plan(6)
+not ok 1 - docker runner test # time=53.705ms
+  ---
+  at:
+    fileName: test\dockerRunner.test.js
+    lineNumber: 29
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('docker runner test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(6)\n"
+  ...
+
+# Subtest: docker runner test same port
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/dockerRunner.test.js:62:9
+        lib/support/dockerRunner.js:144:13
+        Object.start (test/helpers/dockerMocks.js:60:5)
+        lib/support/dockerRunner.js:138:13
+        Object.attach (test/helpers/dockerMocks.js:51:14)
+        lib/support/dockerRunner.js:135:11
+        Object.attach (test/helpers/dockerMocks.js:49:14)
+        lib/support/dockerRunner.js:132:9
+        Docker.createContainer (test/helpers/dockerMocks.js:139:5)
+        Object.start (lib/support/dockerRunner.js:129:12)
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 62
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.fish,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \      setTimeout(function () {\r
+      
+        \        runner.stop(system.topology.containers.fish, child.pid, function
+        (err) {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 54
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('docker runner test same port', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  var runner = dockerRunner()\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 2 - docker runner test same port # time=15.238ms
+  ---
+  at:
+    fileName: test\dockerRunner.test.js
+    lineNumber: 53
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('docker runner test same port', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: file url test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/dockerRunner.test.js:83:9
+        lib/support/dockerRunner.js:144:13
+        Object.start (test/helpers/dockerMocks.js:60:5)
+        lib/support/dockerRunner.js:138:13
+        Object.attach (test/helpers/dockerMocks.js:51:14)
+        lib/support/dockerRunner.js:135:11
+        Object.attach (test/helpers/dockerMocks.js:49:14)
+        lib/support/dockerRunner.js:132:9
+        Docker.createContainer (test/helpers/dockerMocks.js:139:5)
+        Object.start (lib/support/dockerRunner.js:129:12)
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 83
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.wibble,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \      setTimeout(function () {\r
+      
+        \        runner.stop(system.topology.containers.wibble, child.pid, function
+        (err) {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 74
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('file url test', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  var runner = dockerRunner()\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 3 - file url test # time=13.592ms
+  ---
+  at:
+    fileName: test\dockerRunner.test.js
+    lineNumber: 73
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('file url test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: http url test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    not ok 3 - t.notEqual is not a function
+      ---
+      stack: |
+        test/dockerRunner.test.js:104:9
+        lib/support/dockerRunner.js:144:13
+        Object.start (test/helpers/dockerMocks.js:60:5)
+        lib/support/dockerRunner.js:138:13
+        Object.attach (test/helpers/dockerMocks.js:51:14)
+        lib/support/dockerRunner.js:135:11
+        Object.attach (test/helpers/dockerMocks.js:49:14)
+        lib/support/dockerRunner.js:132:9
+        Docker.createContainer (test/helpers/dockerMocks.js:139:5)
+        Object.start (lib/support/dockerRunner.js:129:12)
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 104
+        columnNumber: 9
+      type: TypeError
+      tapCaught: testFunctionThrow
+      source: "    runner.start(system, 'live', system.topology.containers.wibble,
+        exitCb, function (err, child) {\r
+      
+        \      t.equal(null, err)\r
+      
+        \      t.notEqual(undefined, child.pid)\r
+      
+        --------^
+      
+        \      setTimeout(function () {\r
+      
+        \        runner.stop(system.topology.containers.wibble, child.pid, function
+        (err) {\n"
+      ...
+    
+    not ok 4 - test count(3) != plan(4)
+      ---
+      at:
+        fileName: test\dockerRunner.test.js
+        lineNumber: 95
+        columnNumber: 5
+        typeName: Test
+      source: "\r
+      
+        test('http url test', function (t) {\r
+      
+        \  t.plan(4)\r
+      
+        ----^
+      
+        \r
+      
+        \  var runner = dockerRunner()\n"
+      diff: |
+        --- expected
+        +++ actual
+        @@ -1,1 +1,1 @@
+        -4
+        +3
+      ...
+    
+not ok 4 - http url test # time=13.789ms
+  ---
+  at:
+    fileName: test\dockerRunner.test.js
+    lineNumber: 94
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('http url test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(4)\n"
+  ...
+
+# Subtest: disable container test
+    1..2
+    ok 1 - should be equal
+containers disabled, skipping: wibble
+    ok 2 - should be equal
+ok 5 - disable container test # time=6.709ms
+
+# Subtest: preview test
+    1..2
+    ok 1 - should be equal
+    ok 2 - should be equal
+ok 6 - preview test # time=4.798ms
+
+# Subtest: fail start test
+    1..5
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    ok 5 - should be equal
+ok 7 - fail start test # time=4.966ms
+
+1..7
+# time=4820.759ms
+ms

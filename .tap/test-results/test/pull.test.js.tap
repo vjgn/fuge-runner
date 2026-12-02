@@ -1,0 +1,89 @@
+TAP version 14
+# Subtest: git pull test
+    1..2
+    ok 1 - should be equal
+pulling [runme]: https://github.com/apparatus/fuge-dns.git
+[runme_pull - 47800]: There is no tracking information for the current branch.
+    ok 2 - should be equal
+ok 1 - git pull test # time=1280.961ms
+
+# Subtest: pull fail test
+    1..4
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+ok 2 - pull fail test # time=5.961ms
+
+# Subtest: git pull all test
+    1..2
+    ok 1 - should be equal
+skipping [runmeagain] - no repository url specified or duplicate url
+skipping [redis] - no image specified or not running containers
+pulling [runme]: https://github.com/apparatus/fuge-dns.git
+[runme_pull - 22184]: There is no tracking information for the current branch.
+[runme_pull - 22184]: Please specify which branch you want to merge with.
+[runme_pull - 22184]: See git-pull(1) for details.
+[runme_pull - 22184]: 
+[runme_pull - 22184]:     git pull <remote> <branch>
+[runme_pull - 22184]: 
+[runme_pull - 22184]: If you wish to set tracking information for this branch you can do so with:
+[runme_pull - 22184]: 
+[runme_pull - 22184]:     git branch --set-upstream-to=<remote>/<branch> updatedeps-dec2026
+[runme_pull - 22184]: 
+    not ok 2 - test unfinished
+      ---
+      at:
+        fileName: test\pull.test.js
+        lineNumber: 80
+        columnNumber: 1
+        typeName: Object
+      stack: >
+        Object.<anonymous> (test/pull.test.js:80:1)
+      
+        Object.require.extensions.<computed> [as .js]
+        (node_modules/@isaacs/ts-node-temp-fork-for-pr-2009/dist/index.js:784:20)
+        (node_modules/@isaacs/ts-node-temp-fork-for-pr-2009/src/index.ts:1358:43)
+      test: git pull all test
+      source: "\r
+      
+        \r
+      
+        test('git pull all test', function (t) {\r
+      
+        ^
+      
+        \  t.plan(2)\r
+      
+        \  var output = ['Already up-to-date.']\n"
+      ...
+    
+not ok 3 - git pull all test # time=1178.319ms
+  ---
+  at:
+    fileName: test\pull.test.js
+    lineNumber: 80
+    columnNumber: 1
+    typeName: Object
+  source: "\r
+  
+    \r
+  
+    test('git pull all test', function (t) {\r
+  
+    ^
+  
+    \  t.plan(2)\r
+  
+    \  var output = ['Already up-to-date.']\n"
+  ...
+
+not ok 4 - child test left in queue: docker pull fail test
+1..4
+# time=7648.365ms
+= ['Already up-to-date.']\n"
+  ...
+
+not ok 4 - child test left in queue: docker pull fail test
+1..4
+# time=11683.914ms
